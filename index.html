@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#071b2a">
+<title>SKYBOUND — Echoes of the Archipelago</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game"><div id="three-root"></div>
+<div class="vignette"></div>
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">✳</span><span>SKYBOUND<small>ARCHIPELAGO FRONTIER</small></span></a><div class="world-status"><span class="live-dot"></span><span id="location">TIDELIGHT HAVEN</span><i></i><span id="clock">09:42</span></div><button class="icon-button" id="map-button" aria-label="Toggle map">⌖</button></header>
+<aside class="quest-card"><div class="eyebrow"><span class="eyebrow-diamond">◆</span> FIELD DIRECTIVE <span class="quest-id">01 / 06</span></div><h1>Echoes in the wild</h1><p>Clear the corrupted sentries<br>to restore the island beacon.</p><div class="quest-progress"><span id="progress-label">0 / 3 SENTRIES</span><span id="progress-dots"><b></b><b></b><b></b></span></div><div class="divider"></div><div class="mini-objective"><span class="objective-icon">◎</span><span>Follow the signal <small>Ancient Beacon · 240 m</small></span><span class="objective-arrow">↗</span></div></aside>
+<div class="right-stack"><div class="compass"><span class="compass-n">N</span><div class="compass-ring"><span class="needle"></span><span class="compass-tick"></span></div><span class="compass-label">TIDELIGHT</span></div><button id="map-card" class="map-card"><span class="map-grid"></span><span class="map-island"></span><span class="map-player">✦</span><span class="map-caption">WORLD MAP <b>↗</b></span></button></div>
+<div class="bottom-left"><div class="level-tag"><span>✦</span> LV. 08</div><div class="player-name">NOVA <span>·</span> WAYFINDER</div><div class="bar-label"><span>VITALITY</span><span id="health-text">100 / 100</span></div><div class="health-track"><i id="health-bar"></i></div><div class="bar-label energy-label"><span>CORE ENERGY</span><span>72%</span></div><div class="energy-track"><i></i></div></div>
+<div class="bottom-center"><div class="control-hint"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>MOVE</span></div><div class="control-hint"><kbd>⇧</kbd><span>SPRINT</span></div><div class="control-hint"><kbd>SPACE</kbd><span>JUMP</span></div></div>
+<div class="bottom-right"><div class="weapon-label">ARC PULSE <span>MK. II</span></div><button id="attack" class="attack-button"><span>✦</span><small>ATTACK</small><kbd>F</kbd></button><button id="interact" class="interact-button"><kbd>E</kbd> <span>INTERACT</span></button></div>
+<div id="toast" class="toast"></div><div id="center-prompt" class="center-prompt"></div><div id="damage-flash"></div>
+<div id="start-card" class="start-card"><div class="start-icon">✳</div><div><b>THE FRONTIER IS YOURS</b><span>Explore. Fight. Find your way.</span></div><button id="dismiss-start">LET'S GO <span>↗</span></button></div>
+<div class="touch-controls"><div class="joystick" id="joystick"><span></span></div><div class="touch-actions"><button id="touch-jump">↑</button><button id="touch-attack">✦</button></div></div>
+<div id="map-screen" class="map-screen"><button id="close-map">×</button><div class="map-heading"><span>THE SHATTERED BLUE</span><h2>Archipelago map</h2><p>Six islands. One uncharted horizon.</p></div><div class="world-map"><div class="map-land land-one"><b>01</b><span>TIDELIGHT HAVEN</span></div><div class="map-land land-two"><b>02</b><span>VERDANT REACH</span></div><div class="map-land land-three"><b>03</b><span>NEON QUAY</span></div><div class="map-land land-four"><b>04</b><span>EMBERFALL</span></div><div class="map-land land-five"><b>05</b><span>FROSTGLASS</span></div><div class="map-route"></div><div class="map-marker">✦<small>YOU</small></div><div class="map-boat">⌁</div></div><div class="map-legend"><span><i></i> WAYFINDER</span><span><i></i> BEACON SIGNAL</span><span>✧ DISCOVERED REGION</span></div><div class="map-footer">PRESS <kbd>M</kbd> OR <kbd>ESC</kbd> TO RETURN</div></div>
+<div class="toast-note">WASD to explore <span>·</span> F to fight <span>·</span> E to ride</div>
+</div>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script>
+<script type="module" src="game.js"></script>
+</body></html>
